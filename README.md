@@ -96,6 +96,14 @@ func me() Engineer {
 
 <div align="center">
 
+[![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=vinhha-cp&theme=0)](https://git-wrapped.com/profiles/vinhha-cp)
+
+</div>
+
+---
+
+<div align="center">
+
 *"Make it work. Make it right. Make it fast."*
 
 </div>
